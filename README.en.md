@@ -1,22 +1,22 @@
-# AI Assistant Decision Kit
+﻿# AI Assistant Decision Kit
 
-**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
-**Third-party** material, downloaded on 2026-08-24 for study. Helps you decide **which personal AI assistant model to adopt** — or whether to avoid switching platforms unnecessarily — instead of rebuilding the same assistant every time a new product comes out.
+**Third-party** material, downloaded on 2026-08-24 for study. Helps you decide **which personal AI assistant model to adopt** â€” or whether to avoid switching platforms unnecessarily â€” instead of rebuilding the same assistant every time a new product comes out.
 
 - **Author:** Mark Kashef
 - **Source:** [`earlyaidopters/gumroad-resources`](https://github.com/earlyaidopters/gumroad-resources/tree/main/resources/the-ai-assistant-decision-kit)
 - **Product:** https://markkashef.gumroad.com/l/ai-assistant-decision-kit (CAD$ 0+)
 - **Video:** https://youtu.be/aBdMey9nqcM
 - **Interactive map:** https://ai-assistant-house-map.markkashef.chatgpt.site/
-- **License:** MIT — see `kit/LICENSE.md` (Portuguese summary: `traducao/LICENSE-NOTA.md`)
+- **License:** MIT â€” see `kit/LICENSE.md` (Portuguese summary: `traducao/LICENSE-NOTA.md`)
 
 > **Rule for this repository:** the contents of `kit/`, `origem/`, and `zips/` are faithful copies of upstream and remain **untouched**. Our additions (this README and the entire `traducao/` folder) live outside those folders. See `CLAUDE.md`.
 
 
-## 📖 User guide
+## ðŸ“– User guide
 
-Complete guide (landing page + walkthrough): **https://inematds.github.io/ai-assistant-decision-kit/guia/en/**
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/
 
 ---
 
@@ -31,7 +31,7 @@ kit/                           complete unpacked package (upstream, untouched)
   prompts/PASTE-INTO-ANY-AI.md   the path that requires no installation: paste into any AI
   website/OPEN-THE-AI-ASSISTANT-MAP.html   redirect to the online map
   ai-assistant-system-advisor/   the installable skill (SKILL.md + references/ + agents/)
-  LICENSE.md · WEBSITE.md
+  LICENSE.md Â· WEBSITE.md
 origem/                        Gumroad page metadata (upstream, untouched)
   README-origem.md             original product description
   content.md                   copy of the sales page
@@ -39,8 +39,8 @@ origem/                        Gumroad page metadata (upstream, untouched)
 zips/                          the two original .zip files, untouched
 traducao/                      OUR complete pt-BR translation (outside upstream)
   README.md                    translation index + adopted glossary
-  START-HERE.md · WEBSITE.md · LICENSE-NOTA.md
-  prompts/ · website/ · origem/
+  START-HERE.md Â· WEBSITE.md Â· LICENSE-NOTA.md
+  prompts/ Â· website/ Â· origem/
   ai-assistant-system-advisor/   fully translated skill (SKILL.md, agents/, references/, providers/)
 ```
 
@@ -48,10 +48,10 @@ traducao/                      OUR complete pt-BR translation (outside upstream)
 
 | zip | contents |
 |---|---|
-| `AI-Assistant-Decision-Kit.zip` (42 KB) | the complete kit — extracted into `kit/` |
+| `AI-Assistant-Decision-Kit.zip` (42 KB) | the complete kit â€” extracted into `kit/` |
 | `AI-Assistant-System-Advisor-Skill.zip` (35 KB) | just the skill |
 
-**Both include the same skill** — verified with `diff -rq`, byte-for-byte identical. That’s why we extracted only the complete kit; both original zip files are preserved in `zips/`.
+**Both include the same skill** â€” verified with `diff -rq`, byte-for-byte identical. Thatâ€™s why we extracted only the complete kit; both original zip files are preserved in `zips/`.
 
 ## How to use
 
@@ -71,11 +71,11 @@ ln -s ~/projetos/ai-assistant-decision-kit/kit/ai-assistant-system-advisor \
 
 Then ask: *"Use the AI Assistant System Advisor to help me decide which setup fits my real work."*
 
-**Status: NOT installed** — installation is the user’s decision. Always install the **original in English**, not the translation (the translation is for reading).
+**Status: NOT installed** â€” installation is the userâ€™s decision. Always install the **original in English**, not the translation (the translation is for reading).
 
 ### 3. Interactive map
 
-Open https://ai-assistant-house-map.markkashef.chatgpt.site/ (or the redirect HTML in `kit/website/`). The local file is only 1,3 KB — it’s a redirect, not the page; the actual content requires internet access. The map covers the five highlighted assistants, architecture cuts, a draggable tier chart, and a combined capability map. Research frozen on 21/08/2026 (`kit/WEBSITE.md`).
+Open https://ai-assistant-house-map.markkashef.chatgpt.site/ (or the redirect HTML in `kit/website/`). The local file is only 1,3 KB â€” itâ€™s a redirect, not the page; the actual content requires internet access. The map covers the five highlighted assistants, architecture cuts, a draggable tier chart, and a combined capability map. Research frozen on 21/08/2026 (`kit/WEBSITE.md`).
 
 ## What the skill does
 
@@ -90,17 +90,17 @@ An evidence-oriented systems advisor that **interviews before recommending** and
 
 ### Method (five stages, one file per stage in `references/`)
 
-1. **Adaptive interview** (`interview-engine.md`) — up to 2 rounds, max. 3 questions per round; uses `AskUserQuestion` in Claude Code, `request_user_input` in Codex, or a normal conversation. If the user doesn’t point to a real recurring failure, "stay where you are" becomes the leading hypothesis.
-2. **Research** (`research-protocol.md`) — records date/time, opened URLs, releases, and inspected commits; without browsing, uses dated dossiers and warns that volatile facts need to be reverified.
-3. **Decision model** (`decision-model.md`) — chooses the *operational path* before the brand: stay where you are → managed assistant → open-source runtime → custom system (DIY). Separately compares out-of-the-box defaults vs. achievable ceiling across 10 common layers (model/routing, runtime, files, tools/connectors, memory, skills, routines/triggers, interfaces, permissions/trust boundary, maintenance/backup).
-4. **Dossiers** (`references/providers/`) — reads only those relevant to the mode; all six in the full audit.
-5. **Decision package** (`output-contract.md`) — 11 required items, including: a direct verdict naming the path before the product, a diagnosis of what is failing today, a weighted fit table with evidence ratings, runner-up and reasons for exclusions, an inventory of what is kept/lost/rebuilt, a **reversible 30–60 minute test**, and a **seven-day pilot** with success and exit criteria.
+1. **Adaptive interview** (`interview-engine.md`) â€” up to 2 rounds, max. 3 questions per round; uses `AskUserQuestion` in Claude Code, `request_user_input` in Codex, or a normal conversation. If the user doesnâ€™t point to a real recurring failure, "stay where you are" becomes the leading hypothesis.
+2. **Research** (`research-protocol.md`) â€” records date/time, opened URLs, releases, and inspected commits; without browsing, uses dated dossiers and warns that volatile facts need to be reverified.
+3. **Decision model** (`decision-model.md`) â€” chooses the *operational path* before the brand: stay where you are â†’ managed assistant â†’ open-source runtime â†’ custom system (DIY). Separately compares out-of-the-box defaults vs. achievable ceiling across 10 common layers (model/routing, runtime, files, tools/connectors, memory, skills, routines/triggers, interfaces, permissions/trust boundary, maintenance/backup).
+4. **Dossiers** (`references/providers/`) â€” reads only those relevant to the mode; all six in the full audit.
+5. **Decision package** (`output-contract.md`) â€” 11 required items, including: a direct verdict naming the path before the product, a diagnosis of what is failing today, a weighted fit table with evidence ratings, runner-up and reasons for exclusions, an inventory of what is kept/lost/rebuilt, a **reversible 30â€“60 minute test**, and a **seven-day pilot** with success and exit criteria.
 
-Core philosophy: anti-hype. Switching because of social media buzz isn’t a reason; a cheap, reproducible feature in the current setup is a candidate for testing, not a reason to migrate; no one-way moves without a prior trial.
+Core philosophy: anti-hype. Switching because of social media buzz isnâ€™t a reason; a cheap, reproducible feature in the current setup is a candidate for testing, not a reason to migrate; no one-way moves without a prior trial.
 
 ## Provider dossiers
 
-Research frozen on **23/08/2026** — features, prices, limits, and availability change quickly; the skill rechecks first-party sources when browsing is available.
+Research frozen on **23/08/2026** â€” features, prices, limits, and availability change quickly; the skill rechecks first-party sources when browsing is available.
 
 | dossier | type | focus |
 |---|---|---|
@@ -113,8 +113,8 @@ Research frozen on **23/08/2026** — features, prices, limits, and availability
 
 ## Portuguese translation
 
-All documentation has been translated into pt-BR in **[`traducao/`](traducao/README.md)**, mirroring the kit’s structure (same file names). It contains the complete index, adopted glossary (harness, research lock, decision package…) and documented exceptions: `meta.json`/`content.md` (raw platform data) and the license legal text remain untranslated.
+All documentation has been translated into pt-BR in **[`traducao/`](traducao/README.md)**, mirroring the kitâ€™s structure (same file names). It contains the complete index, adopted glossary (harness, research lock, decision packageâ€¦) and documented exceptions: `meta.json`/`content.md` (raw platform data) and the license legal text remain untranslated.
 
 ## License
 
-MIT © 2026 Mark Kashef — guide, prompt, and skill. Official English text: `kit/LICENSE.md`. Unofficial summary: `traducao/LICENSE-NOTA.md`.
+MIT Â© 2026 Mark Kashef â€” guide, prompt, and skill. Official English text: `kit/LICENSE.md`. Unofficial summary: `traducao/LICENSE-NOTA.md`.

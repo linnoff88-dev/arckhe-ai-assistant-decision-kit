@@ -22,7 +22,7 @@ Material de **terceiro**, baixado em 2026-08-24 para estudo. Ajuda a decidir **q
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/ai-assistant-decision-kit/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
 ---
 
