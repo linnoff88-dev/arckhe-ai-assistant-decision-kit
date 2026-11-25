@@ -1,6 +1,6 @@
 ﻿# AI Assistant Decision Kit
 
-**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
+**ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
 **Third-party** material, downloaded on 2026-08-24 for study. Helps you decide **which personal AI assistant model to adopt** â€” or whether to avoid switching platforms unnecessarily â€” instead of rebuilding the same assistant every time a new product comes out.
 

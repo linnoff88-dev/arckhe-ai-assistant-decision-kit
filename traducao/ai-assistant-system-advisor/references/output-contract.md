@@ -1,8 +1,8 @@
-> 🌐 **Tradução não-oficial em português (pt-BR).** Original em inglês: [`ai-assistant-system-advisor/references/output-contract.md`](../../../../kit/ai-assistant-system-advisor/references/output-contract.md) — em caso de divergência, vale o original.
+> 🌐 **Traduçêo nêo-oficial em português (pt-BR).** Original em inglês: [`ai-assistant-system-advisor/references/output-contract.md`](../../../../kit/ai-assistant-system-advisor/references/output-contract.md) — em caso de divergência, vale o original.
 
 # Contrato de Entrega
 
-O pacote de decisão final deve ser útil o bastante para que um comprador possa agir sem precisar de mais uma comparação genérica.
+O pacote de decisêo final deve ser útil o bastante para que um comprador possa agir sem precisar de mais uma comparaçêo genérica.
 
 ## 1. Veredito
 
@@ -19,43 +19,43 @@ Declare:
 - o que o usuário está tentando realizar
 - o que está realmente falhando
 - se o impulso de migrar é guiado por dor, por requisito ou por hype
-- o custo de não fazer nada
+- o custo de nêo fazer nada
 - o custo de migrar
 
 ## 3. Hierarquia de requisitos
 
 Divida os requisitos em:
 
-- não negociáveis
+- nêo negociáveis
 - de alto valor
 - desejáveis
-- atração de rede social sem valor comprovado para o fluxo de trabalho
+- atraçêo de rede social sem valor comprovado para o fluxo de trabalho
 
 ## 4. Tabela de aderência com evidências
 
 Mostre os pesos e as pontuações específicos do usuário. Inclua avaliações separadas de padrões de fábrica e de teto alcançável. Atribua `F`, `O`, `A` ou `U` às pontuações relevantes.
 
-## 5. Recomendação
+## 5. Recomendaçêo
 
 Explique os três motivos mais fortes pelos quais o caminho escolhido se encaixa. Vincule cada motivo a uma resposta da entrevista ou a uma fonte atual.
 
 ## 6. Alternativa consciente do modo
 
-- Na auditoria completa, nomeie o runner-up (segundo colocado) e a restrição exata que o fez perder. Declare qual resposta ou mudança de produto reverteria a ordem.
-- Na auditoria de troca, compare `stay` ("ficar") com o candidato nomeado. Não invente uma terceira opção, a menos que ela tenha sido pesquisada.
-- No mergulho profundo no produto, declare o modelo operacional alternativo mais forte somente se a decisão do usuário exigir um.
-- No blueprint de sistema próprio, compare a construção delimitada com permanecer na stack atual.
+- Na auditoria completa, nomeie o runner-up (segundo colocado) e a restriçêo exata que o fez perder. Declare qual resposta ou mudança de produto reverteria a ordem.
+- Na auditoria de troca, compare `stay` ("ficar") com o candidato nomeado. Nêo invente uma terceira opçêo, a menos que ela tenha sido pesquisada.
+- No mergulho profundo no produto, declare o modelo operacional alternativo mais forte somente se a decisêo do usuário exigir um.
+- No blueprint de sistema próprio, compare a construçêo delimitada com permanecer na stack atual.
 
-## 7. Por que não os demais
+## 7. Por que nêo os demais
 
-Dê uma frase útil por candidato sério que foi realmente pesquisado. Não faça alegativas comparativas sobre produtos fora do escopo de pesquisa do modo. Evite insultar um produto que simplesmente foi otimizado para outro tipo de operador.
+Dê uma frase útil por candidato sério que foi realmente pesquisado. Nêo faça alegativas comparativas sobre produtos fora do escopo de pesquisa do modo. Evite insultar um produto que simplesmente foi otimizado para outro tipo de operador.
 
 ## 8. Padrões de fábrica vs. teto alcançável
 
-Para a recomendação e para a alternativa adequada ao modo, declare:
+Para a recomendaçêo e para a alternativa adequada ao modo, declare:
 
 - o que funciona imediatamente
-- o que exige configuração ou engenharia
+- o que exige configuraçêo ou engenharia
 - o que o fornecedor opera
 - o que o usuário opera
 - o teto realista
@@ -65,7 +65,7 @@ Para a recomendação e para a alternativa adequada ao modo, declare:
 
 Use um ledger funcional. Adicione uma linha para cada dependência que a entrevista revelou, especialmente projetos compartilhados e ativos de propriedade da equipe.
 
-| Camada ou ativo | Localização ou dono atual | Localização ou dono de destino | Ação: manter, reconstruir, exportar, testar | Validação e status | Gatilho de rollback |
+| Camada ou ativo | Localizaçêo ou dono atual | Localizaçêo ou dono de destino | Açêo: manter, reconstruir, exportar, testar | Validaçêo e status | Gatilho de rollback |
 | --- | --- | --- | --- | --- | --- |
 | Arquivos | | | | | |
 | Projetos e workspaces | | | | | |
@@ -77,20 +77,20 @@ Use um ledger funcional. Adicione uma linha para cada dependência que a entrevi
 | Rotinas e agendamentos | | | | | |
 | Interfaces e canais | | | | | |
 | Permissões e segredos | | | | | |
-| Hábitos e aceitação da equipe | | | | | |
+| Hábitos e aceitaçêo da equipe | | | | | |
 
 ## 10. Teste reversível de 30 a 60 minutos
 
 Desenhe um teste em torno do trabalho real do usuário. Ele deve:
 
-- reproduzir a falha exata ou o requisito difícil que disparou a decisão
-- usar entradas copiadas ou não sensíveis
+- reproduzir a falha exata ou o requisito difícil que disparou a decisêo
+- usar entradas copiadas ou nêo sensíveis
 - evitar apagar ou migrar o sistema atual
-- incluir os mesmos critérios de aceitação para os dois sistemas
-- registrar tempo de setup, número de intervenções, qualidade da conclusão, tempo de execução e falhas
-- parar antes de conceder acesso amplo de escrita ou credenciais de produção
+- incluir os mesmos critérios de aceitaçêo para os dois sistemas
+- registrar tempo de setup, número de intervenções, qualidade da conclusêo, tempo de execuçêo e falhas
+- parar antes de conceder acesso amplo de escrita ou credenciais de produçêo
 
-Se a execução com o notebook fechado é o requisito decisivo, o teste precisa realmente fechar ou desconectar o notebook pelo intervalo relevante. Se um conector, colega de equipe, gatilho agendado, arquivo local ou fronteira de aprovação é decisivo, exercite exatamente essa dependência em vez de substituir por uma demonstração genérica.
+Se a execuçêo com o notebook fechado é o requisito decisivo, o teste precisa realmente fechar ou desconectar o notebook pelo intervalo relevante. Se um conector, colega de equipe, gatilho agendado, arquivo local ou fronteira de aprovaçêo é decisivo, exercite exatamente essa dependência em vez de substituir por uma demonstraçêo genérica.
 
 ## 11. Piloto de sete dias
 
@@ -98,26 +98,26 @@ Especifique:
 
 - três fluxos de trabalho reais
 - limiar mínimo de sucesso
-- tempo máximo aceitável de intervenção e manutenção
+- tempo máximo aceitável de intervençêo e manutençêo
 - rastreamento de custo ou uso
 - fronteira de permissões
 - caminho de fallback
 - critérios claros de `adopt`, `extend test` ou `reject` — ou seja, adotar, estender o teste ou rejeitar
 
-## 12. Não migre, a menos que
+## 12. Nêo migre, a menos que
 
-Nomeie o limiar exato que justifica a migração. Exemplo:
+Nomeie o limiar exato que justifica a migraçêo. Exemplo:
 
-`Do not migrate unless the pilot completes the weekly research workflow with at least 30 percent less operator time and no new permission or reliability failure.` — ou seja, "Não migre, a menos que o piloto complete o fluxo semanal de pesquisa com pelo menos 30% menos tempo de operador e nenhuma falha nova de permissão ou confiabilidade."
+`Do not migrate unless the pilot completes the weekly research workflow with at least 30 percent less operator time and no new permission or reliability failure.` — ou seja, "Nêo migre, a menos que o piloto complete o fluxo semanal de pesquisa com pelo menos 30% menos tempo de operador e nenhuma falha nova de permissêo ou confiabilidade."
 
 ## 13. Fontes e confiança
 
 Termine com:
 
-- data de verificação
+- data de verificaçêo
 - links diretos de primeira parte (first-party)
 - tags de release open-source e repositórios canônicos
-- incógnitas não resolvidas
+- incógnitas nêo resolvidas
 - nível de confiança e o que o elevaria
 
-Mantenha fato verificado, observação do usuário e análise visivelmente separados.
+Mantenha fato verificado, observaçêo do usuário e análise visivelmente separados.
