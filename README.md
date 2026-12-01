@@ -1,4 +1,4 @@
-[![arckhe-ai-assistant-decision-kit — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ai-assistant-decision-kit/)
+[![arckhe-ai-assistant-decision-kit — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ai-assistant-decision-kit/guia/)
 
 # AI Assistant Decision Kit
 
