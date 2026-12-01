@@ -16,7 +16,7 @@
 
 ## ðŸ“– User guide
 
-Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-ai-assistant-decision-kit/
 
 ---
 
@@ -64,7 +64,7 @@ Copy all of `kit/prompts/PASTE-INTO-ANY-AI.md` (or the Portuguese version in `tr
 The `kit/ai-assistant-system-advisor/` folder is in Agent Skill format (frontmatter with `name` and `description`). To install:
 
 ```bash
-ln -s ~/projetos/ai-assistant-decision-kit/kit/ai-assistant-system-advisor \
+ln -s ~/projetos/arckhe-ai-assistant-decision-kit/kit/ai-assistant-system-advisor \
       ~/.claude/skills/ai-assistant-system-advisor        # Claude Code
 # Codex: ~/.codex/skills/ai-assistant-system-advisor
 ```

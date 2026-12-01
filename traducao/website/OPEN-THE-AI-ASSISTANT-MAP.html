@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
   <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta http-equiv="refresh" content="0; url=https://ai-assistant-house-map.markkashef.chatgpt.site/" />
@@ -12,7 +13,35 @@
       p { max-width: 34rem; font-size: 1.1rem; line-height: 1.5; }
       a { display: inline-block; margin-top: 1rem; padding: 1rem 1.2rem; color: #fffdf8; background: #171713; font-weight: 700; text-decoration: none; }
       a:hover, a:focus { background: #ef624f; outline: 3px solid #171713; outline-offset: 3px; }
-    </style>
+    
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
+</style>
   </head>
   <body>
   <!-- Traducao nao-oficial em pt-BR. Original: kit/website/OPEN-THE-AI-ASSISTANT-MAP.html -->

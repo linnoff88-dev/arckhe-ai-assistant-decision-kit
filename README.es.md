@@ -16,7 +16,7 @@ Material de **terceros**, descargado en 2026-08-24 para su estudio. Ayuda a deci
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
-GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-ai-assistant-decision-kit/
 
 ---
 
@@ -64,7 +64,7 @@ Copia el archivo completo `kit/prompts/PASTE-INTO-ANY-AI.md` (o la versiêÂ³
 La carpeta `kit/ai-assistant-system-advisor/` tiene el formato Agent Skill (frontmatter con `name` y `description`). Para instalar:
 
 ```bash
-ln -s ~/projetos/ai-assistant-decision-kit/kit/ai-assistant-system-advisor \
+ln -s ~/projetos/arckhe-ai-assistant-decision-kit/kit/ai-assistant-system-advisor \
       ~/.claude/skills/ai-assistant-system-advisor        # Claude Code
 # Codex: ~/.codex/skills/ai-assistant-system-advisor
 ```
