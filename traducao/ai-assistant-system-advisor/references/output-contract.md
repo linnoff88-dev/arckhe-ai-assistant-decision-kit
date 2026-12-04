@@ -1,4 +1,4 @@
-> 🌐 **Traduçêo nêo-oficial em português (pt-BR).** Original em inglês: [`ai-assistant-system-advisor/references/output-contract.md`](../../../../kit/ai-assistant-system-advisor/references/output-contract.md) — em caso de divergência, vale o original.
+> 🌐 **Traduçêo nêo-oficial em português (pt-BR).** Original em inglês: [`ai-assistant-system-advisor/references/output-contract.md`](https://linnoff88-dev.github.io/arckhe-ai-assistant-decision-kit/kit/ai-assistant-system-advisor/references/output-contract.md) — em caso de divergência, vale o original.
 
 # Contrato de Entrega
 

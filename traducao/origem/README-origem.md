@@ -43,9 +43,9 @@ Abra primeiro o mapa e depois execute a auditoria do sistema. Ao final, você de
 
 ## Conteúdo do recurso
 
-Veja [`content.md`](content.md).
+Veja [`https://linnoff88-dev.github.io/arckhe-ai-assistant-decision-kit/`](https://linnoff88-dev.github.io/arckhe-ai-assistant-decision-kit/).
 
 ## Arquivos
 
-- [`AI-Assistant-Decision-Kit.zip`](files/AI-Assistant-Decision-Kit.zip)
-- [`AI-Assistant-System-Advisor-Skill.zip`](files/AI-Assistant-System-Advisor-Skill.zip)
+- [`AI-Assistant-Decision-Kit.zip`](https://linnoff88-dev.github.io/arckhe-ai-assistant-decision-kit/)
+- [`AI-Assistant-System-Advisor-Skill.zip`](https://linnoff88-dev.github.io/arckhe-ai-assistant-decision-kit/)

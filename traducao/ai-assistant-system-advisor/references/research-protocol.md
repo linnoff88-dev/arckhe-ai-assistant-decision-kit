@@ -1,4 +1,4 @@
-> 🌐 **Traduçêo nêo-oficial em português (pt-BR).** Original em inglês: [`ai-assistant-system-advisor/references/research-protocol.md`](../../../../kit/ai-assistant-system-advisor/references/research-protocol.md) — em caso de divergência, vale o original.
+> 🌐 **Traduçêo nêo-oficial em português (pt-BR).** Original em inglês: [`ai-assistant-system-advisor/references/research-protocol.md`](https://linnoff88-dev.github.io/arckhe-ai-assistant-decision-kit/kit/ai-assistant-system-advisor/references/research-protocol.md) — em caso de divergência, vale o original.
 
 # Protocolo de Pesquisa Atual
 

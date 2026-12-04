@@ -45,6 +45,6 @@ See [`content.md`](content.md).
 
 ## Files
 
-- [`AI-Assistant-Decision-Kit.zip`](files/AI-Assistant-Decision-Kit.zip)
-- [`AI-Assistant-System-Advisor-Skill.zip`](files/AI-Assistant-System-Advisor-Skill.zip)
+- [`AI-Assistant-Decision-Kit.zip`](https://linnoff88-dev.github.io/arckhe-ai-assistant-decision-kit/)
+- [`AI-Assistant-System-Advisor-Skill.zip`](https://linnoff88-dev.github.io/arckhe-ai-assistant-decision-kit/)
 
