@@ -1,4 +1,4 @@
-# Traduçêo nêo-oficial em pt-BR.
+# Tradução não-oficial em pt-BR.
 # Original: kit/ai-assistant-system-advisor/agents/openai.yaml (../../kit/ai-assistant-system-advisor/agents/openai.yaml) — vale o original.
 interface:
   display_name: "AI Assistant System Advisor"

@@ -1,4 +1,4 @@
-> 🌐 **Traduçêo nêo-oficial em português (pt-BR).** Original em inglês: [`WEBSITE.md`](../kit/WEBSITE.md) — em caso de divergência, vale o original.
+> 🌐 **Tradução não-oficial em português (pt-BR).** Original em inglês: [`WEBSITE.md`](../kit/WEBSITE.md) — em caso de divergência, vale o original.
 
 # Mapa Interativo de Assistentes de IA
 
@@ -15,4 +15,4 @@ https://ai-assistant-house-map.markkashef.chatgpt.site/
 
 ## Trava de pesquisa
 
-A comparaçêo filmada foi pesquisada até 21 de agosto de 2026. Recursos, preços, limites e disponibilidade dos produtos podem mudar. Consulte os links das fontes no rodapé do mapa ao vivo para obter informações atuais de primeira parte.
+A comparação filmada foi pesquisada até 21 de agosto de 2026. Recursos, preços, limites e disponibilidade dos produtos podem mudar. Consulte os links das fontes no rodapé do mapa ao vivo para obter informações atuais de primeira parte.

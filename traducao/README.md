@@ -1,15 +1,15 @@
-# traducao/ — versêo em português (pt-BR) do kit
+# traducao/ — versão em português (pt-BR) do kit
 
-Traduçêo **nossa, nêo-oficial** de toda a documentaçêo do *The AI Assistant Decision Kit* (Mark Kashef, MIT). Feita em 2026-08-25 a partir dos originais intactos em `../kit/` e `../origem/`.
+Tradução **nossa, não-oficial** de toda a documentação do *The AI Assistant Decision Kit* (Mark Kashef, MIT). Feita em 2026-08-25 a partir dos originais intactos em `../kit/` e `../origem/`.
 
 - Os originais em inglês **continuam sendo a referência válida**; esta pasta existe para leitura e estudo em português.
-- **Cross-link nos dois sentidos:** todo arquivo traduzido traz no topo (ou logo após o frontmatter) um cabeçalho linkando o original em `kit/` — "🌐 Traduçêo nêo-oficial… em caso de divergência, vale o original". A tabela abaixo também mapeia cada par. Os originais permanecem intocáveis, entêo o link reverso vive só neste lado.
-- A estrutura espelha exatamente a do kit (mesmos nomes de arquivo), entêo referências cruzadas internas (ex.: `references/interview-engine.md`) continuam fazendo sentido.
-- **Nêo instale a skill a partir daqui** — instale o original (`../kit/ai-assistant-system-advisor/`); o frontmatter traduzido pode nêo disparar o mesmo comportamento nas ferramentas.
+- **Cross-link nos dois sentidos:** todo arquivo traduzido traz no topo (ou logo após o frontmatter) um cabeçalho linkando o original em `kit/` — "🌐 Tradução não-oficial… em caso de divergência, vale o original". A tabela abaixo também mapeia cada par. Os originais permanecem intocáveis, então o link reverso vive só neste lado.
+- A estrutura espelha exatamente a do kit (mesmos nomes de arquivo), então referências cruzadas internas (ex.: `references/interview-engine.md`) continuam fazendo sentido.
+- **Não instale a skill a partir daqui** — instale o original (`../kit/ai-assistant-system-advisor/`); o frontmatter traduzido pode não disparar o mesmo comportamento nas ferramentas.
 
 ## Índice de traduções
 
-| traduçêo | original |
+| tradução | original |
 |---|---|
 | [`START-HERE.md`](START-HERE.md) | `kit/START-HERE.md` |
 | [`WEBSITE.md`](WEBSITE.md) | `kit/WEBSITE.md` |
@@ -32,23 +32,23 @@ Traduçêo **nossa, nêo-oficial** de toda a documentaçêo do *The AI Assistant
 
 ## O que ficou de fora (de propósito)
 
-- `origem/meta.json` e `origem/content.md` — dados brutos de plataforma (metadados Gumroad e cópia de marketing da página de vendas), sem valor de documentaçêo.
+- `origem/meta.json` e `origem/content.md` — dados brutos de plataforma (metadados Gumroad e cópia de marketing da página de vendas), sem valor de documentação.
 - Texto legal de `kit/LICENSE.md` — licenças só valem no idioma original; veja o resumo em [`LICENSE-NOTA.md`](LICENSE-NOTA.md).
 - `zips/` — binários.
 
 ## Glossário adotado
 
-Termos técnicos mantidos em inglês, com traduçêo na primeira ocorrência quando ajuda:
+Termos técnicos mantidos em inglês, com tradução na primeira ocorrência quando ajuda:
 
-| termo no original | traduçêo adotada |
+| termo no original | tradução adotada |
 |---|---|
-| harness | harness (arcabouço de execuçêo) |
+| harness | harness (arcabouço de execução) |
 | stay put | ficar onde está |
 | managed assistant | assistente gerenciado |
 | open-source runtime | runtime open-source |
 | owned system / DIY | sistema próprio (DIY) |
 | defaults vs ceiling | padrões de fábrica vs. teto alcançável |
-| decision packet | pacote de decisêo |
+| decision packet | pacote de decisão |
 | research lock | lock de pesquisa |
 | dossier | dossiê |
 | switching cost / ledger | custo de troca / inventário de troca |
@@ -65,4 +65,4 @@ Nomes próprios de produtos (Grok Bot, Hermes Agent, Claude Cowork, ChatGPT Work
 
 - *AI Assistant System Advisor* (persona/título em prosa) → "Assessor de Sistemas de Assistente de IA"; o identificador da skill segue sempre em inglês.
 - Code spans retóricos ficaram em inglês com glosa fora do span quando útil (`stay put`, `OpenClaw remembers`, `Do not switch unless`…).
-- *switching ledger* → "inventário de troca"; *Ordinary default* (coluna) → "Padrêo comum"/"Padrêo típico"; *secret redaction* → "mascaramento de segredos"; *specialist lanes* → "trilhas de especialista"; *rollout* e empréstimos consagrados (gateway, cron, sandbox, workspace, dry run, allowlist…) mantidos.
+- *switching ledger* → "inventário de troca"; *Ordinary default* (coluna) → "Padrão comum"/"Padrão típico"; *secret redaction* → "mascaramento de segredos"; *specialist lanes* → "trilhas de especialista"; *rollout* e empréstimos consagrados (gateway, cron, sandbox, workspace, dry run, allowlist…) mantidos.
